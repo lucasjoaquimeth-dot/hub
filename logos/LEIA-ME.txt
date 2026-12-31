@@ -1,0 +1,2 @@
+Logotipos dos fornecedores de modelos de IA: pacote @lobehub/icons-static-svg (LobeHub, licença MIT, ver LICENSE-lobe-icons.txt).
+As marcas pertencem aos respectivos titulares e aparecem apenas para identificar o fornecedor do modelo.
